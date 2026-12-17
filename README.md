@@ -4,6 +4,12 @@ Multi-tenant SaaS API and workspace dashboard built with Go, Gin, GORM, and
 PostgreSQL. One application instance and one database serve many tenants, with
 isolation enforced at the database level rather than only in application code.
 
+## Overview
+
+![Tenant SaaS Backend overview: landing page, sign-in, plan quotas, RBAC roles and the audit log](docs/media/overview.gif)
+
+Recorded from a local run: the landing page, signing in to a workspace, plan quotas on the overview, database-driven roles and permissions, and the append-only audit log. The organization and its data are demo data.
+
 This README is written as a system design document with GitHub-rendered diagrams
 (Mermaid), so the architecture is visible directly on the repository page.
 
